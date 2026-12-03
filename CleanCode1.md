@@ -1,0 +1,2 @@
+1. Sword was a company that developed a debugger for C but as C++ became more popular they updated their product to support it. But, the developers rushed the original release resulting in messy code making C++ support hard to implement and eventually bankrupting the company.
+2. The productivity trap is when programmers initially work quickly but slow down as their code becomes messier. When management puts more pressure on coders to be productive it causes them to rush and write messy code ultimately slowing them down.
