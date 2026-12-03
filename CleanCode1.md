@@ -4,6 +4,5 @@
 4. The Big Redesign in the Sky happens when code becomes so unorginized that coders decide to completely rewrite it. It doesn't work because the original system continues to receive updates meaning the new system is always trying to catch up and eventualy becomes just as messy.
 5. Code rot is the gradual worsening of code because of poor maintenance. Rigidity is when tiny changes butterfly into numerous other changes, fragility is when changes unexpectedly break other parts of the code, inseparability is when parts cannot easily be separated, and opacity is when code becomes to complicated to understand.
 6. The irony is that coders write messy code to go faster when in reality it actually slows them down. Sherlock says that if you want to go fast you have to stay clean. This is difficult because spending extra time cleaning code sometimes seems counterproductive when trying to meet deadlines but it will pay off in the long run.
-
-
-
+7. Clean code is easy to read and understand. Stroustrup believes it should be efficient, Booch believes it should be simple, Feathers believes it should look like someone cared, and Cunningham believes it should behave as expected. Curly's Law says that code should do one thing and should allow coders to work more efficiently.
+8. The Boy Scout Rule states that coders should always leave code cleaner than they found it. I think Uncle Bob ends with this rule because consistently making small improvements prevents code rot and helps coders avoid the productivity trap.
