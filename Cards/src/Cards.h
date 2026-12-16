@@ -52,16 +52,16 @@ struct Deck
     Deck subdeck(int l, int h) const;
     Deck merge(const Deck& d) const;
     Deck merge_sort() const;
-    // void print() const;
+    void print() const;
     int find_lowest(int l, int h);
 };
-/*
+
 struct WarCard : Card
 {
     using Card::Card;
 
-    bool operator==(const WarCard& c2) const;
-    bool operator>(const WarCard& c2) const;
+    bool equals(const WarCard& c2) const;
+    bool is_greater(const WarCard& c2) const;
 };
 
 struct Pile 
@@ -80,4 +80,4 @@ struct Pile
     WarCard remove_card();
     void move_cards(Pile& p);
 };
-*/
+
