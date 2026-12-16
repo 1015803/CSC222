@@ -7,7 +7,7 @@ using namespace std;
 struct Fraction {
     int numerator;
     int denominator;
-
+    Fraction(string s);
     Fraction();
     Fraction(int n, int d);
 };
