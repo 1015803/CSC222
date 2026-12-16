@@ -21,3 +21,20 @@ TEST_CASE("Test can render a Fraction as a string") {
     Fraction f2(-7, 11);
     CHECK(f2.to_string() == "-7/11");
 }
+int gcd(int a, int b) {
+    while (b != 0) {
+        int remainder = a % b;
+        a = b;
+        b = remainder;
+    }
+
+    if (a < 0) {
+        return -a;
+    }
+
+    return a;
+}
+
+
+
+

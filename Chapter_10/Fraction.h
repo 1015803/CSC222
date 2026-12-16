@@ -11,7 +11,7 @@ struct Fraction {
     Fraction();
     Fraction(int n, int d);
     string to_string() const;
-
+    int gcd(int a, int b);
 
 
 
