@@ -10,6 +10,12 @@ struct Fraction {
     Fraction(string s);
     Fraction();
     Fraction(int n, int d);
+    string to_string() const;
+
+
+
+
+
 };
 
 #endif
