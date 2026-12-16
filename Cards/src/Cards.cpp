@@ -228,7 +228,6 @@ Deck Deck::subdeck(int l, int h) const
     return sub;
 }
 
-/*
 void Deck::print() const
 {
     for (int i = 0; i < cards.size(); i++) {
@@ -284,4 +283,3 @@ void Pile::move_cards(Pile& p)
         add_card(p.remove_card());
     }
 }
-*/
