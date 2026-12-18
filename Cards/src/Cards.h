@@ -59,7 +59,7 @@ struct Deck
 struct WarCard : Card
 {
     using Card::Card;
-
+//This stuff
     bool equals(const WarCard& c2) const;
     bool is_greater(const WarCard& c2) const;
 };

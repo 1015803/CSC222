@@ -235,7 +235,7 @@ void Deck::print() const
     }
 }
 
-
+//This stuff
 bool WarCard::equals(const WarCard& c2) const
 {
     return (rank == c2.rank);
